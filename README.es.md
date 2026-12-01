@@ -1,6 +1,6 @@
 # bicho-dancando
 
-[![bicho-dancando](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![bicho-dancando](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren q
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-bicho-dancando/
 
 Kit para tomar el baile de un video y hacer que **cualquier animal** baile igual: cerdo, capibara, gatita.
 Usa Kling con la suscripciêÂ³n (CLI `kling`) y, como alternativa gratis, Agnes. Los scripts locales

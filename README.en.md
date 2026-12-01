@@ -1,6 +1,6 @@
 # bicho-dancando
 
-[![bicho-dancando](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![bicho-dancando](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ bicho-dancando is a script kit for anyone who makes short videos and wants a kit
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-bicho-dancando/
 
 A kit for taking the dance from a video and making **any animal** dance the same way: pig, capybara, kitten.
 It uses Kling through your subscription (CLI `kling`) and Agnes as a free alternative. The local scripts

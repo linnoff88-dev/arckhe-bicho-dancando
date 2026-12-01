@@ -3,7 +3,7 @@ __pycache__/
 *.mp4
 saida/
 guia/assets/*.codex.log
-guia/assets/*.png.tmp
+guia/assets/# *.png.tmp
 saida/
 ref/
 kit/*.task
