@@ -6,7 +6,7 @@
 
 ## QuêÂ© es
 
-bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren que un animal baile igual que en un video de referencia. TêÂº proporcionas un video de alguien bailando y una frase que describe al animal; el kit pinta ropa sobre el bailarêÂ­n, crea la imagen del animal de pie y le pide a Kling (generador de video con IA) que copie los pasos. Al final, une la mêÂºsica y un cierre con el texto de ARCKHê AI. Necesitas una suscripciêÂ³n de Kling, la herramienta de lêÂ­nea de comandos instalada, Python y ffmpeg.
+bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren que un animal baile igual que en un video de referencia. TêÂº proporcionas un video de alguien bailando y una frase que describe al animal; el kit pinta ropa sobre el bailarêÂ­n, crea la imagen del animal de pie y le pide a Kling (generador de video con IA) que copie los pasos. Al final, une la mêÂºsica y un cierre con el texto de ARCKHÉ AI. Necesitas una suscripciêÂ³n de Kling, la herramienta de lêÂ­nea de comandos instalada, Python y ffmpeg.
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
@@ -36,7 +36,7 @@ Los tres animales bailando el mismo baile (216 crêÂ©ditos cada uno):
 
 Leyenda: ê°Å¸Â§Â  sesiêÂ³n con Nei êÂ· ê¢Å¡â¢ê¯Â¸Â script êÂ· ê°Å¸Â¤â servicio de IA
 
-1. ê°Å¸Â§Â  **Elegir el video de referencia** (un bailarêÂ­n de cuerpo entero, cêÂ¡mara fija). Descargarlo con ARCKHêvox:
+1. ê°Å¸Â§Â  **Elegir el video de referencia** (un bailarêÂ­n de cuerpo entero, cêÂ¡mara fija). Descargarlo con ARCKHÉvox:
    `python3 baixar_v1.py --url "<URL>" --outdir ref/`
 2. ê¢Å¡â¢ê¯Â¸Â **Vestir al bailarêÂ­n** ê¢â¬â `python3 kit/vestir.py ref/video.mp4 vestida.mp4`. MediaPipe detecta la pose y la
    silueta de cada cuadro, y pinta una camiseta y un pantalêÂ³n corto. Por quêÂ©: Kling **rechaza** videos de cuerpos que parecen desnudos
@@ -49,7 +49,7 @@ Leyenda: ê°Å¸Â§Â  sesiêÂ³n con Nei êÂ· ê¢Å¡â¢ê¯Â¸�
    de la referencia no se transfiera al animal.
 5. ê¢Å¡â¢ê¯Â¸Â **MêÂºsica + cierre** ê¢â¬â unir el audio de referencia y ejecutar `python3 kit/fecho.py danca.mp4 final.mp4`:
    durante los êÂºltimos 4,5 s, el video se oscurece y el texto se escribe letra por letra
-   ("construindo no / **ARCKHê AI** / baixa o kit" (construyendo en / **ARCKHê AI** / descarga el kit), Montserrat Black, amarillo `#FACC15`).
+   ("construindo no / **ARCKHÉ AI** / baixa o kit" (construyendo en / **ARCKHÉ AI** / descarga el kit), Montserrat Black, amarillo `#FACC15`).
 6. ê°Å¸Â§Â  **Revisar la hoja de cuadros** antes de publicar (rostro, fondo, manos).
 7. ê¢Å¡â¢ê¯Â¸Â **Publicar** ê¢â¬â YouTube con `yt-pubx --agendar` (uno por hora) e Instagram/TikTok con Metricool.
 
@@ -75,7 +75,7 @@ hoja y vuelve a generar solo el clip defectuoso.
 | `kit/dancar.sh` | pasos 2ê¢â¬â5 en una llamada |
 | `kit/vestir.py` | pinta ropa sobre el bailarêÂ­n de referencia (pose + mêÂ¡scara de MediaPipe) |
 | `kit/boneco.py` | dibuja un maniquêÂ­ de lêÂ­neas con el mismo baile (êÂºtil para estudiar la coreografêÂ­a) |
-| `kit/fecho.py` | oscurece el final y escribe el texto de ARCKHê AI letra por letra |
+| `kit/fecho.py` | oscurece el final y escribe el texto de ARCKHÉ AI letra por letra |
 | `kit/agnes_poses.py` | versiêÂ³n Agnes: poses + clips keyframe |
 
 Requisitos: `ffmpeg`, Python 3 con `mediapipe`, `opencv-python`, `pillow`; CLI `kling` con sesiêÂ³n iniciada
