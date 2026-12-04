@@ -1,6 +1,6 @@
 # bicho-dancando
 
-[![bicho-dancando](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/
+[![bicho-dancando](https://linnoff88-dev.github.io/arckhe-bicho-dancando/guia/)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 

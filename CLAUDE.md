@@ -1,6 +1,6 @@
-ï»¿# CLAUDE.md ê¢â¬â bicho-dancando
+ï»¿# CLAUDE.md — bicho-dancando
 
-Kit: danêÂ§a de um vêÂ­deo ê¢â â qualquer bicho (Kling motion control + referêÂªncia vestida). Processo no README.
+Kit: dança de um vídeo → qualquer bicho (Kling motion control + referência vestida). Processo no README.
 Conta/autor: linnoff88-dev <linnoff88-dev@gmail.com>.
 
 ## Self-learning
