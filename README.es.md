@@ -1,6 +1,6 @@
 # bicho-dancando
 
-[![bicho-dancando](guia/assets/banner-es.jpg)](https://inematds.github.io/bicho-dancando/guia/es/)
+[![bicho-dancando](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren q
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/bicho-dancando/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-bicho-dancando/guia/es/**
 
 Kit para tomar el baile de un video y hacer que **cualquier animal** baile igual: cerdo, capibara, gatita.
 Usa Kling con la suscripción (CLI `kling`) y, como alternativa gratis, Agnes. Los scripts locales
@@ -36,7 +36,7 @@ Los tres animales bailando el mismo baile (216 créditos cada uno):
 
 Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 servicio de IA
 
-1. 🧠 **Elegir el video de referencia** (un bailarín de cuerpo entero, cámara fija). Descargarlo con inemavox:
+1. 🧠 **Elegir el video de referencia** (un bailarín de cuerpo entero, cámara fija). Descargarlo con arckhevox:
    `python3 baixar_v1.py --url "<URL>" --outdir ref/`
 2. ⚙️ **Vestir al bailarín** — `python3 kit/vestir.py ref/video.mp4 vestida.mp4`. MediaPipe detecta la pose y la
    silueta de cada cuadro, y pinta una camiseta y un pantalón corto. Por qué: Kling **rechaza** videos de cuerpos que parecen desnudos
