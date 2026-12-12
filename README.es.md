@@ -1,12 +1,12 @@
 # bicho-dancando
 
-[![bicho-dancando](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/guia/es/)
+[![bicho-dancando](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bicho-dancando/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren que un animal baile igual que en un video de referencia. Tú proporcionas un video de alguien bailando y una frase que describe al animal; el kit pinta ropa sobre el bailarín, crea la imagen del animal de pie y le pide a Kling (generador de video con IA) que copie los pasos. Al final, une la música y un cierre con el texto de ARCKHÉ AI.CLUB. Necesitas una suscripción de Kling, la herramienta de línea de comandos instalada, Python y ffmpeg.
+bicho-dancando es un kit de scripts para quienes hacen videos cortos y quieren que un animal baile igual que en un video de referencia. Tú proporcionas un video de alguien bailando y una frase que describe al animal; el kit pinta ropa sobre el bailarín, crea la imagen del animal de pie y le pide a Kling (generador de video con IA) que copie los pasos. Al final, une la música y un cierre con el texto de ARCKHÉ AI. Necesitas una suscripción de Kling, la herramienta de línea de comandos instalada, Python y ffmpeg.
 
 ## 📖 Guía de uso
 
@@ -49,7 +49,7 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 servicio de IA
    de la referencia no se transfiera al animal.
 5. ⚙️ **Música + cierre** — unir el audio de referencia y ejecutar `python3 kit/fecho.py danca.mp4 final.mp4`:
    durante los últimos 4,5 s, el video se oscurece y el texto se escribe letra por letra
-   ("construindo no / **ARCKHÉ AI.CLUB** / baixa o kit" (construyendo en / **ARCKHÉ AI.CLUB** / descarga el kit), Montserrat Black, amarillo `#FACC15`).
+   ("construindo no / **ARCKHÉ AI** / baixa o kit" (construyendo en / **ARCKHÉ AI** / descarga el kit), Montserrat Black, amarillo `#FACC15`).
 6. 🧠 **Revisar la hoja de cuadros** antes de publicar (rostro, fondo, manos).
 7. ⚙️ **Publicar** — YouTube con `yt-pubx --agendar` (uno por hora) e Instagram/TikTok con Metricool.
 
@@ -75,7 +75,7 @@ hoja y vuelve a generar solo el clip defectuoso.
 | `kit/dancar.sh` | pasos 2–5 en una llamada |
 | `kit/vestir.py` | pinta ropa sobre el bailarín de referencia (pose + máscara de MediaPipe) |
 | `kit/boneco.py` | dibuja un maniquí de líneas con el mismo baile (útil para estudiar la coreografía) |
-| `kit/fecho.py` | oscurece el final y escribe el texto de ARCKHÉ AI.CLUB letra por letra |
+| `kit/fecho.py` | oscurece el final y escribe el texto de ARCKHÉ AI letra por letra |
 | `kit/agnes_poses.py` | versión Agnes: poses + clips keyframe |
 
 Requisitos: `ffmpeg`, Python 3 con `mediapipe`, `opencv-python`, `pillow`; CLI `kling` con sesión iniciada
